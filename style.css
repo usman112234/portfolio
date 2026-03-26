@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d6a11c;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+
+.menu a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.icons img {
+    width: 30px;
+    margin-left: 10px;
+}
+
+/* Main Layout */
+.main {
+    display: flex;
+    padding: 40px 50px;
+}
+
+/* Left Side */
+.left {
+    width: 40%;
+    text-align: center;
+    position: relative;
+}
+
+.left img {
+    width: 220px;
+}
+
+.vertical-text {
+    position: absolute;
+    left: -30px;
+    top: 50%;
+    transform: rotate(-90deg);
+    font-weight: bold;
+}
+
+.left button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #9fa61a;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Right Side */
+.right {
+    width: 60%;
+}
+
+.right h1 {
+    margin-bottom: 10px;
+}
+
+.right p {
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* Work Section */
+.work-heading {
+    margin-top: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.box {
+    width: 110px;
+    height: 80px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.view {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: underline;
+    color: black;
+}
